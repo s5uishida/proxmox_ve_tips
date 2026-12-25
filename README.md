@@ -165,7 +165,7 @@ For example, you may use N3 and N6 interfaces with [UPG-VPP](https://github.com/
 
 A quick measurement using iperf3  on a VirtIO network between two Ubuntu 26.04 VMs on a Proxmox VE machine with an Intel Core-i5 10400 CPU showed the following results:
 
-| A--B | 1) TCP<br>throughput | 2) UDP<br>throughput | 2) UDP<br>packet loss | 3) RTT<br>(msec) |
+| A--B | TCP [1]<br>throughput | UDP [2]<br>throughput | UDP [2]<br>packet loss | RTT [3]<br>(msec) |
 | --- | --- | --- | --- | --- |
 | 192.168.16.151 -- 192.168.16.152 | S:38.5 Gbps<br>R:38.5 Gbps | S:7.86 Gbps<br>R:6.62 Gbps | 16 % | 0.247 |
 
