@@ -163,7 +163,15 @@ For maximum performance, a VirtIO paravirtualized NIC is recommended.
 You may use the network with DPDK and XDP on a Linux OS that supports VirtIO.
 For example, you may use N3 and N6 interfaces with [UPG-VPP](https://github.com/travelping/upg-vpp) (with DPDK) or [eUPF](https://github.com/edgecomllc/eupf) (eBPF/XDP native driver mode) on VirtIO.
 
-A quick measurement using iperf3  on a VirtIO network between two Ubuntu 26.04 VMs on a Proxmox VE machine with an Intel Core-i5 10400 CPU showed the following results:
+The test environment is as follows.
+
+| Item | Value |
+| --- | --- |
+| CPU | Intel Core-i5 10400 |
+| Mem | 32 GB |
+| Proxmox VE | 9.3.1 |
+
+A quick measurement using iperf3 on a VirtIO network between two Ubuntu 26.04 VMs showed the following results.
 
 | A--B | TCP [1]<br>throughput | UDP [2]<br>throughput | UDP [2]<br>packet loss | RTT [3]<br>(msec) |
 | --- | --- | --- | --- | --- |
