@@ -169,7 +169,7 @@ The test environment is as follows.
 | --- | --- |
 | CPU | Intel Core-i5 10400 |
 | Mem | 32 GB |
-| Proxmox VE | 9.3.1 |
+| VM environment | Proxmox VE 9.3.1 (Hypervisor) |
 
 A quick measurement using iperf3 on a VirtIO network between two Ubuntu 26.04 VMs showed the following results.
 
